@@ -47,7 +47,7 @@ We used household surveys to construct 125 profiles per country, assigning routi
 | Mexico | [ENASIC 2022](https://www.inegi.org.mx/programas/enasic/2022/default.html) with housing attributes matched from [ENIGH 2024](https://www.inegi.org.mx/programas/enigh/nc/2024/default.html) |
 | United States | [Residential Energy Consumption Survey, 2020, version 7](https://www.eia.gov/consumption/residential/data/2020/index.php?view=microdata) |
 
-Each household has air conditioning and three to five other controllable loads. A CP-SAT solver scheduled the same tasks under both alternatives using [EnergyBridge](https://github.com/Agentic-Intelligence-Lab/EnergyBridge) controls. EnergyPlus simulated both schedules with identical housing, equipment and weather. See [source terms](../LICENSE.md#source-acknowledgments).
+Each household has air conditioning and three to five other controllable loads. A CP-SAT solver scheduled the same tasks under both alternatives using the control constraints described in EnergyBridge (2026). EnergyPlus simulated both schedules with identical housing, equipment and weather. See the [simulation references and data sources](../LICENSE.md#source-acknowledgments).
 
 ## Survey files
 

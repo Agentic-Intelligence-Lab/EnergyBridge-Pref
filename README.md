@@ -2,13 +2,15 @@
 
 **Can a model predict when a household will pay more to reduce demand during a grid request?**
 
-For each of **200 synthetic households**, predict three choices between electricity schedules A and B using seven days of past decisions. [EnergyPlus](https://github.com/NatLabRockies/EnergyPlus/releases/tag/v25.2.0) simulates their effects on electricity use, cost and indoor temperature. GPT-6 Luna makes the reference choices in each household’s assigned role.
+For each of **200 synthetic households**, predict three choices between electricity schedules A and B using seven days of past decisions. EnergyPlus 25.2.0 simulates their effects on electricity use, cost and indoor temperature. GPT-6 Luna makes the reference choices in each household’s assigned role.
 
 [Quick start](#quick-start) · [Evaluation](#evaluation) · [Data](#data) · [Human survey](survey/README.md) · [License](LICENSE.md)
 
 ## Quick start
 
-Run from the repository root with Python 3.13. The example runs locally without a model or API key.
+Download this repository as a ZIP and extract it. From the directory containing `data/` and `evaluation/`, run the commands below with Python 3.13. The example runs locally without a model or API key.
+
+To check the archive on Linux, run `sha256sum -c SHA256SUMS`. On macOS, use `shasum -a 256 -c SHA256SUMS`. The manifest covers the files inside the ZIP, independent of its name or top-level folder.
 
 ```sh
 python -m pip install -r evaluation/requirements.txt
